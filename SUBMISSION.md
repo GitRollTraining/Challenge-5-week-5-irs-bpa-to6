@@ -38,6 +38,13 @@ Work you do in Databricks itself isn't recorded this way. Before pushing from on
 
 If it says **No Git credential configured**: click **View / edit your Git credentials**, then **Add Git credential**, choose GitHub and **Link Git account**, sign in to GitHub and click **Authorize**. Come back and click **Commit & Push** again.
 
+If it says **The link to your GitHub account does not have access** (likely on your first push, because this is a new fork):
+
+1. In the red box, click the blue **here** in step 1. If GitHub asks which account, click **Continue** beside your own account.
+2. Click **Configure** (or **Install**, if it shows that) beside your own account, not an organization. If GitHub asks you to confirm it's you, follow its steps.
+3. Under **Repository access**, keep **Only select repositories**. Click **Select repositories**, add `Challenge-5-week-5-irs-bpa-to6`, and keep any repositories already listed. Click **Save**.
+4. Come back to Databricks, close the red box, and click **Commit & Push** again. Your ticks and message are still there.
+
 If you run cell 13 again after pushing, it rewrites `readback.json`: push again.
 
 Check on GitHub that your fork shows the new commit.
