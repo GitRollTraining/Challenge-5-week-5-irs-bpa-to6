@@ -1,6 +1,6 @@
 # How to hand in the week 5 Challenge
 
-Your fork is your hand-in. The grader reads only the files in it, at the commit your link names.
+Your fork is your hand-in. The grader reads only the files on its `main` branch.
 
 ## 1. Fork this repository and open it in Databricks (before you start)
 
@@ -51,11 +51,10 @@ Check on GitHub that your fork shows the new commit.
 
 ## 3. Turn it in on Classroom
 
-The grader reads only the link you attach, and only the commit that link names.
+The grader reads the `main` branch of the fork you link.
 
-1. On your fork's GitHub page, click the commit count (such as "42 Commits"), then click your latest commit.
-2. Copy the address from the browser's address bar. It looks like `https://github.com/<your account>/Challenge-5-week-5-irs-bpa-to6/commit/` followed by 40 letters and numbers. It must have `/commit/` in it, not `/tree/` or `/blob/`.
-3. In the Classroom assignment, under **Your work**, click **Add or create**, then **Link**. Paste the address, then click **Add link**.
-4. Click **Turn in**, then **Turn in** again to confirm.
+1. Open your fork on GitHub and copy the address from the browser's address bar. It looks like `https://github.com/<your account>/Challenge-5-week-5-irs-bpa-to6`.
+2. In the Classroom assignment, under **Your work**, click **Add or create**, then **Link**. Paste the address, then click **Add link**.
+3. Click **Turn in**, then **Turn in** again to confirm.
 
-If you push again after turning in: click **Unsubmit**, remove the old link (the **X** on its box), add the new commit's link the same way, and turn in again.
+If you push again after turning in: click **Unsubmit**, then **Turn in** again, so it is graded again.
